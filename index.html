@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Control de Cuarteles</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>Mapa de Control de Aplicaciones</h1>
+        <p>Registro de aplicaciones - Olivares Bajo</p>
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             PANEL DE REGISTRO
+        ========================== -->
+
+        <section class="panel">
+
+            <h2>Registrar aplicación</h2>
+
+            <!-- FECHA -->
+            <label for="fecha">
+                Fecha de aplicación
+            </label>
+
+            <input
+                type="date"
+                id="fecha"
+            >
+            
+            <!-- CUARTEL -->
+            <label for="cuartel">
+                Cuartel
+            </label>
+
+            <select id="cuartel">
+
+                <option value="">
+                    Seleccione un cuartel
+                </option>
+
+            </select>
+
+
+            <!-- RESTRICCIÓN -->
+            <label for="restriccion">
+                Restricción
+            </label>
+
+            <select id="restriccion">
+
+                <option value="">
+                    Seleccione una restricción
+                </option>
+
+                <option value="48">
+                    48 horas
+                </option>
+
+                <option value="24">
+                    24 horas
+                </option>
+
+                <option value="12">
+                    12 horas
+                </option>
+
+                <option value="6">
+                    6 horas
+                </option>
+
+                <option value="0">
+                    Sin restricción
+                </option>
+
+            </select>
+
+            <!-- BOTÓN -->
+            <button onclick="registrarAplicacion()">
+                Registrar
+            </button>
+
+        </section>
+
+
+        <!-- =========================
+     MAPA
+========================== -->
+
+   
+    <!-- CONTENEDOR ÚNICO: MAPA + LEYENDA -->
+   
+
+</section>
+<section class="mapa-container">
+    <header>
+        <h1>Mapa de Control de Aplicaciones</h1>
+        <p>OLIVARES BAJO - UNIFRUTTI </p>
+    </header>
+   
+
+    <div class="contenido-mapa">
+
+        <!-- Contenedor exclusivo del mapa -->
+        <div class="mapa-box">
+            <div id="mapa"></div>
+        </div>
+
+        <!-- Contenedor exclusivo de la leyenda -->
+        <div class="leyenda-box">
+
+            <h3>Período de Reingreso</h3>
+
+            <div class="leyenda-tabla">
+
+                <div class="encabezado">COLOR</div>
+                <div class="encabezado">HORAS</div>
+
+                <div class="franja rojo48"></div>
+                <div>48 HORAS</div>
+
+                <div class="franja rojo24"></div>
+                <div>24 HORAS</div>
+
+                <div class="franja naranja12"></div>
+                <div>12 HORAS</div>
+
+                <div class="franja amarillo6"></div>
+                <div>6 HORAS</div>
+
+                <div class="franja verde0"></div>
+                <div>SIN RESTRICCIÓN</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+    </main>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
